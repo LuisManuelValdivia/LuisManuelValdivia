@@ -1,86 +1,68 @@
-
-<h1 align="center">Luis Manuel Valdivia Martinez</h1>
-
-<h3 align="center">Software Developer</h3>
-
 <p align="center">
-  Web Development · Mobile Apps · Game Development
+  <img src="./banner.svg" alt="Luis Manuel Valdivia Martínez — Software Developer" width="100%" />
 </p>
-
-<p align="center">
-  Hidalgo, México
-</p>
-
----
 
 ## Sobre mí
 
-Soy estudiante de Ingeniería en Desarrollo y Gestión de Software,
-apasionado por la tecnología, el desarrollo de soluciones digitales
-y el aprendizaje continuo.
+Estudiante de Ingeniería en Desarrollo y Gestión de Software, próximo a egresar. Me apasiona transformar ideas en soluciones digitales funcionales, combinando desarrollo Full Stack, aplicaciones móviles y videojuegos.
 
-Me considero una persona optimista, sociable, responsable y
-con entusiasmo por afrontar nuevos retos.
+Me considero una persona optimista, sociable y comprometida con el aprendizaje continuo. Me motiva colaborar en equipo, resolver problemas y afrontar nuevos retos profesionales.
 
-- Desarrollo de aplicaciones web y móviles.
-- Desarrollo de videojuegos y experiencias interactivas.
-- Interés por la innovación y las nuevas tecnologías.
-- Actualmente fortaleciendo mis habilidades profesionales.
-
----
+Tengo experiencia académica y práctica en desarrollo de software, diseño de APIs REST, bases de datos relacionales, despliegue de aplicaciones y gestión de proyectos de TI.
 
 ## Tecnologías y herramientas
 
-### Desarrollo web
+**Frontend**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro" />
 
-### Desarrollo móvil y videojuegos
+HTML · CSS · JavaScript · TypeScript · React · Next.js · Astro
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,cs,unity&theme=dark" />
-</p>
+**Backend y bases de datos**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,prisma&theme=dark" alt="Node.js, NestJS, PostgreSQL, Prisma" />
+
+Node.js · NestJS · PostgreSQL · Prisma · API REST · JWT
+
+**Desarrollo móvil y videojuegos**
+
+<img src="https://skillicons.dev/icons?i=react,cs,unity&theme=dark" alt="React Native, C sharp, Unity" />
 
 React Native · Expo · C# · Unity
 
-### Herramientas de desarrollo
+**Herramientas y despliegue**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Git, GitHub, Visual Studio Code, Vercel" />
 
----
+Git · GitHub · VS Code · Vercel · Railway · Cloudinary
 
 ## Proyectos destacados
 
 | Proyecto | Descripción |
 | :--- | :--- |
-| **CEMYDI** | Sistema de gestión integral con plataforma web y aplicación móvil. |
-| **AlojaHuejutla** | Plataforma digital para la búsqueda de hospedaje y alojamiento. |
-| **[Carlos Pacheco — Redesign](https://github.com/LuisManuelValdivia/soycarlospacheco-redesign)** | Rediseño de un sitio web de marca personal. |
-| **V-Picks** | Plataforma de análisis estadístico y proyecciones deportivas de NBA y fútbol. |
-| **Fragmentos de Vida** | Videojuego 2D de plataformas y aventuras desarrollado con Unity. |
+| **CEMYDI** | Sistema web de gestión para una ortopedia, con catálogo, inventario, autenticación y API REST. Participación en backend, base de datos, seguridad, despliegue y gestión del proyecto. |
+| **AlojaHuejutla** | Plataforma digital orientada a la búsqueda de hospedaje y alojamiento. |
+| **Carlos Pacheco — Redesign** | Rediseño frontend de un sitio web de marca personal desarrollado con Astro. |
+| **V-Picks** | Plataforma de análisis estadístico y proyecciones deportivas de NBA y fútbol, en desarrollo. |
+| **Fragmentos de Vida** | Videojuego 2D de plataformas y aventuras desarrollado con Unity y C#. |
 
----
+## Actividad en GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LuisManuelValdivia&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff" alt="Estadísticas públicas de GitHub" />
+</p>
 
 ## Contacto
 
 <p align="center">
   <a href="https://www.linkedin.com/in/luis-valdivia-40b30242b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:luismvaldivia07@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/LuisManuelValdivia">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Correo-30363D?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Correo electrónico" />
   </a>
 </p>
 
 ---
 
-<p align="center">
-  <i>Siempre aprendiendo, creando y evolucionando.</i>
-</p>
+<p align="center"><i>Siempre aprendiendo, creando y evolucionando.</i></p>

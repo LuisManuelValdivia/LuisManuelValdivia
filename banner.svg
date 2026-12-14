@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Luis Manuel Valdivia Martínez — Software Developer</title>
+  <desc id="desc">Full Stack, Web Development, Mobile Development. Hidalgo, México.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#142c45"/></linearGradient>
+    <pattern id="lines" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V30" stroke="#58a6ff" stroke-opacity=".07"/></pattern>
+    <clipPath id="clip"><rect width="1000" height="260" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <path d="M750 0H1000V260H490Z" fill="url(#lines)"/>
+    <rect x="1" y="1" width="998" height="258" rx="12" fill="none" stroke="#30465d"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g fill="#7192b3" font-family="monospace" font-size="14" letter-spacing="2"><text x="48" y="40">LUIS / DEV</text><text x="952" y="40" text-anchor="end">01 — PORTFOLIO</text></g>
+      <rect x="465" y="60" width="70" height="3" rx="1.5" fill="#58a6ff"/>
+      <text x="500" y="109" fill="#f0f6fc" font-size="37" font-weight="700" text-anchor="middle">Luis Manuel Valdivia Martínez</text>
+      <text x="500" y="149" fill="#58a6ff" font-size="23" letter-spacing="3" text-anchor="middle">SOFTWARE DEVELOPER</text>
+      <text x="500" y="185" fill="#b1c0d0" font-size="17" text-anchor="middle">Full Stack · Web Development · Mobile Development</text>
+      <text x="500" y="228" fill="#8b9eb3" font-size="13" letter-spacing="4" text-anchor="middle">HIDALGO, MÉXICO</text>
+    </g>
+  </g>
+</svg>
